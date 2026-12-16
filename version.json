@@ -6,5 +6,13 @@
   "notes": {
     "en": "Please update: calls are charged only once the voice connects, so a call that never connects costs nothing. You also hear a ringing tone while you wait.",
     "ta": "தயவுசெய்து update செய்யுங்கள்: குரல் இணைந்த பிறகே அழைப்புக்கு நாணயம் கழிக்கப்படும்; இணையாத அழைப்புக்கு கட்டணம் இல்லை. காத்திருக்கும்போது ringing சத்தமும் கேட்கும்."
+  },
+  "play": {
+    "versionCode": 17,
+    "version": "1.6.9",
+    "notes": {
+      "en": "New: when your coins run out, recharge right on the call screen and call the same listener again. Also new: Meetin Weekly AutoPay, first week ₹9.",
+      "ta": "புதுசு: coins முடிஞ்சா call screen-லயே recharge பண்ணி, அதே listener-க்கு மறுபடி call பண்ணலாம். Meetin Weekly AutoPay: முதல் வாரம் ₹9."
+    }
   }
 }
