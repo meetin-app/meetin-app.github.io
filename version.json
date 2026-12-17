@@ -8,11 +8,11 @@
     "ta": "தயவுசெய்து update செய்யுங்கள்: குரல் இணைந்த பிறகே அழைப்புக்கு நாணயம் கழிக்கப்படும்; இணையாத அழைப்புக்கு கட்டணம் இல்லை. காத்திருக்கும்போது ringing சத்தமும் கேட்கும்."
   },
   "play": {
-    "versionCode": 17,
-    "version": "1.6.9",
+    "versionCode": 18,
+    "version": "1.7.0",
     "notes": {
-      "en": "New: when your coins run out, recharge right on the call screen and call the same listener again. Also new: Meetin Weekly AutoPay, first week ₹9.",
-      "ta": "புதுசு: coins முடிஞ்சா call screen-லயே recharge பண்ணி, அதே listener-க்கு மறுபடி call பண்ணலாம். Meetin Weekly AutoPay: முதல் வாரம் ₹9."
+      "en": "Update for the new welcome offer: the first week of Meetin Weekly is ₹9 for 85 coins, then ₹100 a week. Cancel anytime in Google Play.",
+      "ta": "புதிய update: Meetin Weekly முதல் வாரம் ₹9-க்கு 85 coins, அதன் பிறகு வாரம் ₹100. Google Play-ல் எப்போது வேண்டுமானாலும் cancel செய்யலாம்."
     }
   }
 }
